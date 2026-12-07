@@ -1,0 +1,651 @@
+student_id,semester_level,gpa,interests,study_hours_per_week,video_completion_pct,quiz_avg_score,forum_posts,attendance_rate,learning_style
+STU0001,5,2.83,Cloud & DevOps; Cybersecurity & Networks,19.8,72.7,71.2,10,72.6,Reading/Theory
+STU0002,3,1.92,Software Engineering; Data & Systems,8.7,55.7,66.9,5,75.2,Reading/Theory
+STU0003,4,3.51,Cybersecurity & Networks; Software Engineering,15.4,92.0,79.6,5,88.4,Hands-On
+STU0004,6,2.26,AI & Data Science; Cybersecurity & Networks,12.6,83.7,74.0,3,76.0,Reading/Theory
+STU0005,2,1.96,Cybersecurity & Networks; Data & Systems,10.8,55.5,68.5,4,84.6,Hands-On
+STU0006,2,4.0,Software Engineering; Cybersecurity & Networks,14.1,80.5,78.0,2,79.8,Reading/Theory
+STU0007,3,1.69,Software Engineering; Cloud & DevOps,7.3,90.0,95.6,2,79.6,Visual
+STU0008,6,1.84,Software Engineering; Data & Systems,17.3,72.7,72.9,10,90.3,Hands-On
+STU0009,3,2.39,Software Engineering; Cybersecurity & Networks,15.7,46.8,87.4,9,75.0,Visual
+STU0010,7,1.2,Software Engineering; Cloud & DevOps,5.3,53.4,71.3,6,81.2,Collaborative
+STU0011,9,3.67,Software Engineering; AI & Data Science,18.0,86.8,99.0,8,79.6,Hands-On
+STU0012,4,2.85,Software Engineering; Data & Systems,17.5,79.6,99.0,8,85.0,Hands-On
+STU0013,9,2.27,Software Engineering; Data & Systems,7.4,81.7,74.0,5,62.1,Visual
+STU0014,6,1.74,Data & Systems; Cybersecurity & Networks,11.6,72.7,88.9,4,52.6,Visual
+STU0015,6,2.5,Cloud & DevOps; AI & Data Science,13.8,63.9,82.3,9,89.0,Visual
+STU0016,8,2.21,AI & Data Science; Data & Systems,10.1,45.4,61.8,7,76.8,Collaborative
+STU0017,8,2.82,AI & Data Science; Software Engineering,15.6,73.5,96.9,6,85.7,Hands-On
+STU0018,8,2.61,Cybersecurity & Networks; Data & Systems,9.7,81.8,80.1,6,91.0,Hands-On
+STU0019,7,1.35,AI & Data Science; Cybersecurity & Networks,11.3,43.1,58.9,5,72.5,Reading/Theory
+STU0020,2,2.23,AI & Data Science; Cloud & DevOps,14.2,78.0,73.7,10,70.9,Reading/Theory
+STU0021,4,3.05,Software Engineering; Data & Systems,9.7,87.7,73.3,1,66.4,Collaborative
+STU0022,8,1.2,AI & Data Science; Cybersecurity & Networks,3.537499999999996,44.0,75.3,4,76.6,Hands-On
+STU0023,4,1.2,Cloud & DevOps; Cybersecurity & Networks,12.1,66.3,53.2,5,76.1,Reading/Theory
+STU0024,5,2.36,Data & Systems; Cloud & DevOps,12.0,87.9,79.4,3,89.0,Reading/Theory
+STU0025,4,2.17,AI & Data Science; Software Engineering,11.0,79.3,76.0,7,67.8,Visual
+STU0026,2,2.43,Cybersecurity & Networks; Cloud & DevOps,24.1,80.2,86.7,14,73.6,Hands-On
+STU0027,5,3.03,AI & Data Science; Cloud & DevOps,16.0,81.3,90.3,4,75.4,Visual
+STU0028,7,3.55,Software Engineering; Cloud & DevOps,13.7,95.0,75.8,9,93.9,Visual
+STU0029,6,2.59,Data & Systems; AI & Data Science,13.9,74.2,81.0,5,87.2,Hands-On
+STU0030,4,2.83,Cloud & DevOps; AI & Data Science,17.8,69.4,83.4,6,87.0,Hands-On
+STU0031,7,1.84,Data & Systems; Software Engineering,15.9,50.6,83.6,3,78.0,Reading/Theory
+STU0032,4,2.43,Data & Systems; Cloud & DevOps,21.4,58.8,91.2,2,88.3,Reading/Theory
+STU0033,3,2.59,Data & Systems; Software Engineering,11.9,86.7,91.9,9,79.7,Reading/Theory
+STU0034,6,2.62,AI & Data Science; Cloud & DevOps,11.1,97.1,93.6,1,79.6,Collaborative
+STU0035,6,1.81,Cloud & DevOps; Data & Systems,9.3,64.4,67.1,2,74.8,Collaborative
+STU0036,4,1.39,Software Engineering; Data & Systems,7.1,73.0,76.2,1,76.6,Visual
+STU0037,4,3.43,Software Engineering; Data & Systems,14.2,90.9,85.0,5,95.9,Hands-On
+STU0038,2,1.77,AI & Data Science; Data & Systems,7.9,72.7,73.3,2,81.0,Visual
+STU0039,7,2.77,Cloud & DevOps; Data & Systems,12.7,53.4,99.0,3,80.6,Reading/Theory
+STU0040,7,1.5,Data & Systems; Cybersecurity & Networks,9.6,53.7,69.4,4,83.2,Hands-On
+STU0041,2,2.43,AI & Data Science; Cybersecurity & Networks,12.7,84.2,60.9,6,87.9,Collaborative
+STU0042,2,3.01,AI & Data Science; Data & Systems,19.4,78.9,52.5,7,87.6,Reading/Theory
+STU0043,7,1.9,Cloud & DevOps; Software Engineering,12.1,62.6,64.4,7,86.2,Visual
+STU0044,2,2.43,Cybersecurity & Networks; AI & Data Science,13.2,67.0,68.9,10,57.9,Hands-On
+STU0045,6,2.31,Cloud & DevOps; Data & Systems,11.9,53.7,78.0,5,66.4,Reading/Theory
+STU0046,5,2.71,Data & Systems; Software Engineering,17.5,62.4,80.9,7,80.0,Hands-On
+STU0047,8,2.07,Software Engineering; Cloud & DevOps,18.2,76.8,75.5,7,82.2,Hands-On
+STU0048,3,2.43,Cybersecurity & Networks; Software Engineering,14.2,68.7,60.8,6,73.2,Collaborative
+STU0049,3,1.35,Software Engineering; Cybersecurity & Networks,9.9,65.0,61.4,1,79.6,Hands-On
+STU0050,2,2.43,Cloud & DevOps; AI & Data Science,12.7,92.1,78.0,6,92.2,Hands-On
+STU0051,2,2.59,Software Engineering; Data & Systems,19.1,58.8,80.9,8,67.4,Collaborative
+STU0052,3,3.31,AI & Data Science; Cybersecurity & Networks,21.2,94.4,81.8,4,66.6,Visual
+STU0053,7,2.52,Cybersecurity & Networks; Data & Systems,24.6,77.8,69.4,8,76.8,Hands-On
+STU0054,3,2.43,Cybersecurity & Networks; Data & Systems,16.5,82.4,70.8,5,77.9,Hands-On
+STU0055,9,2.48,Cloud & DevOps; AI & Data Science,15.7,80.0,79.1,4,72.2,Collaborative
+STU0056,3,2.55,AI & Data Science; Cybersecurity & Networks,14.2,72.7,78.4,8,77.1,Reading/Theory
+STU0057,7,1.2,Cloud & DevOps; Cybersecurity & Networks,10.3,72.7,44.6,3,68.2,Reading/Theory
+STU0058,3,1.68,AI & Data Science; Cybersecurity & Networks,13.2,58.1,63.4,7,65.6,Visual
+STU0059,7,2.7,Software Engineering; Cybersecurity & Networks,15.8,84.8,86.0,8,74.2,Visual
+STU0060,3,3.11,Data & Systems; Software Engineering,14.2,77.1,97.1,5,80.8,Visual
+STU0061,4,2.06,Data & Systems; Software Engineering,16.9,52.1,72.7,7,79.6,Visual
+STU0062,2,1.2,AI & Data Science; Data & Systems,7.1,53.1,76.9,5,81.2,Hands-On
+STU0063,9,2.43,AI & Data Science; Cloud & DevOps,21.7,98.2,99.0,11,80.4,Collaborative
+STU0064,8,2.43,AI & Data Science; Data & Systems,8.5,75.7,76.8,9,79.6,Reading/Theory
+STU0065,5,2.43,AI & Data Science; Data & Systems,14.9,91.2,74.8,9,76.2,Visual
+STU0066,7,2.43,Cybersecurity & Networks; Data & Systems,19.9,83.2,64.5,7,80.9,Reading/Theory
+STU0067,2,3.04,Cybersecurity & Networks; Cloud & DevOps,14.2,79.8,74.4,14,99.5,Reading/Theory
+STU0068,2,2.13,AI & Data Science; Data & Systems,22.0,58.6,75.7,8,79.9,Visual
+STU0069,7,2.51,AI & Data Science; Software Engineering,12.8,59.1,81.6,7,94.3,Hands-On
+STU0070,2,2.39,Cybersecurity & Networks; Software Engineering,8.7,72.7,58.1,3,77.8,Hands-On
+STU0071,4,2.49,Data & Systems; Cybersecurity & Networks,15.0,49.6,85.4,3,68.3,Hands-On
+STU0072,2,3.34,Software Engineering; AI & Data Science,16.5,78.2,85.1,8,100.0,Hands-On
+STU0073,7,2.43,Software Engineering; Cybersecurity & Networks,21.4,73.2,98.6,7,92.1,Collaborative
+STU0074,3,2.01,Cybersecurity & Networks; Data & Systems,8.5,78.4,74.7,8,66.7,Visual
+STU0075,9,2.03,AI & Data Science; Cybersecurity & Networks,10.6,57.4,65.2,2,80.8,Visual
+STU0076,2,2.72,Software Engineering; AI & Data Science,14.2,65.4,73.5,6,78.9,Hands-On
+STU0077,8,1.41,Cybersecurity & Networks; Data & Systems,5.6,61.2,78.2,1,67.2,Hands-On
+STU0078,4,1.24,Data & Systems; Software Engineering,7.9,63.9,72.9,8,77.7,Collaborative
+STU0079,3,2.58,Cloud & DevOps; Data & Systems,20.0,89.0,81.4,8,100.0,Collaborative
+STU0080,6,2.63,Cybersecurity & Networks; Cloud & DevOps,7.6,72.7,91.7,7,91.4,Hands-On
+STU0081,4,2.25,Software Engineering; Data & Systems,9.4,100.0,65.9,2,66.6,Visual
+STU0082,2,1.2,Software Engineering; Cybersecurity & Networks,16.5,62.8,66.7,6,80.8,Visual
+STU0083,7,3.61,Cloud & DevOps; AI & Data Science,19.0,91.2,85.7,8,77.6,Collaborative
+STU0084,9,2.42,AI & Data Science; Cloud & DevOps,16.4,73.6,78.0,7,72.3,Visual
+STU0085,5,2.69,AI & Data Science; Cybersecurity & Networks,18.6,58.4,88.1,4,47.9,Visual
+STU0086,5,2.08,AI & Data Science; Data & Systems,15.0,72.7,89.7,7,48.0,Collaborative
+STU0087,6,3.93,Cybersecurity & Networks; Software Engineering,21.4,100.0,99.0,6,90.8,Hands-On
+STU0088,5,1.91,Software Engineering; Cybersecurity & Networks,13.7,72.7,67.0,5,84.3,Hands-On
+STU0089,8,3.01,Data & Systems; Cybersecurity & Networks,13.2,85.5,89.0,6,93.5,Hands-On
+STU0090,6,1.34,Software Engineering; Data & Systems,14.2,69.3,61.9,2,76.7,Reading/Theory
+STU0091,6,2.95,Software Engineering; Data & Systems,11.7,82.8,78.5,5,82.6,Visual
+STU0092,2,2.81,Software Engineering; Data & Systems,11.8,80.0,89.2,4,76.9,Visual
+STU0093,7,1.2,AI & Data Science; Software Engineering,15.7,71.7,73.9,1,54.3,Hands-On
+STU0094,2,2.35,Software Engineering; Data & Systems,19.5,81.6,68.8,2,71.1,Collaborative
+STU0095,9,1.96,AI & Data Science; Cybersecurity & Networks,13.4,63.5,89.7,5,78.1,Hands-On
+STU0096,3,3.09,Cybersecurity & Networks; Data & Systems,15.3,71.6,84.7,8,73.3,Collaborative
+STU0097,2,3.38,Cloud & DevOps; Cybersecurity & Networks,18.2,86.4,75.7,8,76.6,Visual
+STU0098,7,3.77,AI & Data Science; Software Engineering,19.7,72.0,96.0,4,94.6,Hands-On
+STU0099,4,3.94,Cloud & DevOps; Data & Systems,20.9,88.8,92.0,7,98.7,Hands-On
+STU0100,5,2.18,Cybersecurity & Networks; AI & Data Science,8.8,84.4,63.5,5,89.3,Hands-On
+STU0101,9,2.66,Data & Systems; Software Engineering,13.7,79.9,71.2,4,75.9,Hands-On
+STU0102,3,2.43,AI & Data Science; Software Engineering,9.7,65.1,86.7,1,80.3,Hands-On
+STU0103,8,2.32,AI & Data Science; Data & Systems,18.7,79.5,83.8,14,72.7,Collaborative
+STU0104,8,2.48,AI & Data Science; Data & Systems,14.2,72.7,75.5,7,82.4,Collaborative
+STU0105,6,2.1,AI & Data Science; Data & Systems,7.6,79.6,84.8,2,75.6,Visual
+STU0106,8,3.1,AI & Data Science; Data & Systems,23.8,78.5,99.0,3,76.2,Reading/Theory
+STU0107,6,3.04,AI & Data Science; Cybersecurity & Networks,15.1,61.6,99.0,4,86.8,Collaborative
+STU0108,6,2.11,Cybersecurity & Networks; Cloud & DevOps,16.7,53.2,81.4,8,71.8,Reading/Theory
+STU0109,9,1.3,Software Engineering; AI & Data Science,10.5,57.0,78.0,6,79.6,Hands-On
+STU0110,6,2.81,Cybersecurity & Networks; AI & Data Science,14.5,70.1,80.9,7,83.7,Hands-On
+STU0111,7,1.47,Cloud & DevOps; Cybersecurity & Networks,14.2,73.0,66.0,1,62.2,Hands-On
+STU0112,8,2.44,AI & Data Science; Cybersecurity & Networks,13.7,49.0,62.9,6,87.1,Visual
+STU0113,6,2.9,AI & Data Science; Cybersecurity & Networks,4.4,80.1,82.7,6,72.6,Hands-On
+STU0114,2,2.5,AI & Data Science; Data & Systems,13.0,62.0,72.1,9,77.8,Visual
+STU0115,5,1.65,Software Engineering; Cybersecurity & Networks,14.2,60.1,76.8,6,67.1,Collaborative
+STU0116,8,3.34,Software Engineering; AI & Data Science,23.1,65.2,83.9,2,67.9,Hands-On
+STU0117,8,1.2,Cybersecurity & Networks; Cloud & DevOps,8.8,44.6,51.7,1,65.3,Collaborative
+STU0118,8,2.71,Cybersecurity & Networks; AI & Data Science,15.1,66.4,89.7,9,78.9,Hands-On
+STU0119,7,1.43,Data & Systems; Cloud & DevOps,13.9,65.5,71.3,2,93.6,Visual
+STU0120,4,2.77,Cloud & DevOps; Cybersecurity & Networks,11.5,78.6,84.8,4,65.2,Reading/Theory
+STU0121,4,2.43,Cloud & DevOps; Software Engineering,14.9,77.1,80.4,5,87.9,Reading/Theory
+STU0122,3,2.12,Cybersecurity & Networks; Cloud & DevOps,12.7,72.5,54.1,6,70.8,Visual
+STU0123,9,3.01,Cybersecurity & Networks; AI & Data Science,12.0,92.0,69.6,3,77.5,Visual
+STU0124,3,2.93,Cybersecurity & Networks; Software Engineering,14.8,82.5,76.8,4,79.1,Visual
+STU0125,3,1.47,Data & Systems; AI & Data Science,11.6,67.6,62.7,3,75.3,Hands-On
+STU0126,8,1.89,AI & Data Science; Data & Systems,8.9,72.7,63.4,4,86.1,Hands-On
+STU0127,6,1.78,Data & Systems; Software Engineering,10.0,96.3,66.4,2,69.7,Collaborative
+STU0128,2,1.73,Software Engineering; Cloud & DevOps,9.1,52.4,78.0,3,91.3,Hands-On
+STU0129,9,2.58,Cybersecurity & Networks; Software Engineering,13.3,71.7,78.9,1,79.6,Hands-On
+STU0130,7,2.78,Data & Systems; Cloud & DevOps,14.2,47.8,76.4,6,84.4,Visual
+STU0131,5,2.79,Cybersecurity & Networks; AI & Data Science,13.1,97.0,77.2,5,98.9,Visual
+STU0132,9,3.05,Software Engineering; Cybersecurity & Networks,19.0,54.2,97.0,10,83.9,Collaborative
+STU0133,6,1.23,AI & Data Science; Cybersecurity & Networks,12.5,69.7,67.1,3,80.4,Visual
+STU0134,9,2.25,Cybersecurity & Networks; Cloud & DevOps,6.2,74.0,78.0,6,74.0,Hands-On
+STU0135,8,3.29,Data & Systems; Software Engineering,10.6,79.1,85.2,8,87.3,Hands-On
+STU0136,8,3.0,Data & Systems; AI & Data Science,15.5,85.5,91.8,4,78.6,Hands-On
+STU0137,2,2.63,AI & Data Science; Cloud & DevOps,18.3,51.5,78.1,7,84.5,Collaborative
+STU0138,8,3.69,Cybersecurity & Networks; Cloud & DevOps,23.1,77.4,81.3,11,100.0,Reading/Theory
+STU0139,7,2.79,Cybersecurity & Networks; AI & Data Science,17.9,81.4,79.8,7,79.4,Collaborative
+STU0140,2,1.98,AI & Data Science; Cloud & DevOps,9.4,93.6,81.4,4,81.5,Collaborative
+STU0141,8,2.45,Software Engineering; Data & Systems,13.0,77.1,67.6,3,74.4,Collaborative
+STU0142,3,3.54,AI & Data Science; Data & Systems,16.5,97.8,87.8,13,94.8,Reading/Theory
+STU0143,4,2.56,Software Engineering; Cybersecurity & Networks,22.5,45.6,77.0,7,75.7,Hands-On
+STU0144,6,2.78,Software Engineering; Cybersecurity & Networks,14.2,97.3,90.1,3,83.1,Collaborative
+STU0145,3,1.66,AI & Data Science; Data & Systems,10.9,45.1,77.4,2,73.3,Hands-On
+STU0146,8,2.49,Software Engineering; Data & Systems,14.8,78.6,72.3,4,78.9,Hands-On
+STU0147,9,1.66,Data & Systems; Cybersecurity & Networks,21.8,59.5,64.5,13,61.9,Hands-On
+STU0148,9,2.61,Software Engineering; Data & Systems,13.5,69.3,69.2,2,74.1,Hands-On
+STU0149,4,2.87,AI & Data Science; Cloud & DevOps,17.4,100.0,76.9,4,86.1,Hands-On
+STU0150,4,3.57,Cybersecurity & Networks; AI & Data Science,19.3,77.8,79.4,6,100.0,Visual
+STU0151,2,3.87,Software Engineering; Cloud & DevOps,18.3,97.8,71.8,11,93.5,Hands-On
+STU0152,7,2.43,AI & Data Science; Software Engineering,20.5,85.5,58.5,9,73.9,Hands-On
+STU0153,9,2.43,Software Engineering; Data & Systems,19.6,100.0,81.9,6,79.6,Hands-On
+STU0154,6,1.2,AI & Data Science; Cloud & DevOps,3.537499999999996,63.0,58.1,6,72.8,Reading/Theory
+STU0155,7,2.48,Cloud & DevOps; Data & Systems,12.9,73.0,91.4,6,100.0,Visual
+STU0156,9,3.12,Software Engineering; Cybersecurity & Networks,15.7,96.6,68.5,14,80.4,Visual
+STU0157,4,2.58,Software Engineering; Cloud & DevOps,13.0,70.5,75.4,3,89.7,Reading/Theory
+STU0158,2,3.66,Software Engineering; AI & Data Science,14.0,96.2,86.4,11,76.3,Hands-On
+STU0159,2,1.2,Software Engineering; Cloud & DevOps,6.7,52.9,58.0,5,64.1,Hands-On
+STU0160,9,1.6,AI & Data Science; Software Engineering,14.2,62.9,90.9,5,93.2,Hands-On
+STU0161,7,1.96,Software Engineering; Cloud & DevOps,10.9,75.8,82.1,4,74.0,Hands-On
+STU0162,9,2.43,Software Engineering; AI & Data Science,15.0,80.9,78.6,4,88.6,Hands-On
+STU0163,3,2.81,AI & Data Science; Data & Systems,14.2,77.3,89.5,0,98.3,Reading/Theory
+STU0164,4,1.72,Cybersecurity & Networks; AI & Data Science,12.8,73.7,68.2,9,41.7,Visual
+STU0165,3,2.16,Data & Systems; AI & Data Science,16.9,55.6,77.8,8,61.5,Hands-On
+STU0166,2,3.26,AI & Data Science; Data & Systems,14.1,75.9,80.7,4,81.0,Visual
+STU0167,6,2.49,Cloud & DevOps; Cybersecurity & Networks,14.2,53.1,86.6,5,88.9,Visual
+STU0168,5,2.77,Cybersecurity & Networks; AI & Data Science,12.8,100.0,78.0,5,94.8,Hands-On
+STU0169,6,1.88,Cybersecurity & Networks; AI & Data Science,5.1,69.7,68.7,0,71.3,Visual
+STU0170,5,2.43,Software Engineering; Data & Systems,19.8,95.1,83.6,11,80.2,Collaborative
+STU0171,2,1.73,Data & Systems; Software Engineering,11.5,41.9,71.8,7,66.6,Hands-On
+STU0172,3,2.54,AI & Data Science; Data & Systems,16.1,86.2,86.4,2,64.1,Reading/Theory
+STU0173,8,1.48,Data & Systems; Cybersecurity & Networks,9.6,66.1,52.5,4,72.8,Hands-On
+STU0174,4,2.24,Software Engineering; Data & Systems,11.5,93.9,78.0,4,67.8,Hands-On
+STU0175,6,2.39,Cloud & DevOps; AI & Data Science,13.9,60.9,74.7,8,66.8,Visual
+STU0176,8,3.24,Cloud & DevOps; Data & Systems,9.6,72.6,78.0,4,100.0,Hands-On
+STU0177,8,2.58,Cloud & DevOps; AI & Data Science,13.9,72.7,74.9,9,88.5,Visual
+STU0178,8,2.62,Software Engineering; Cloud & DevOps,11.4,59.7,74.5,2,86.0,Hands-On
+STU0179,6,3.57,AI & Data Science; Software Engineering,17.8,74.1,82.6,7,79.6,Visual
+STU0180,3,3.33,Software Engineering; Cybersecurity & Networks,21.1,72.1,64.9,12,93.0,Visual
+STU0181,2,2.14,Software Engineering; Data & Systems,15.1,81.0,72.8,11,90.6,Hands-On
+STU0182,8,3.16,AI & Data Science; Data & Systems,22.0,77.0,85.3,14,83.5,Hands-On
+STU0183,3,2.5,AI & Data Science; Cloud & DevOps,7.8,70.0,70.3,7,77.5,Hands-On
+STU0184,8,2.09,Cloud & DevOps; AI & Data Science,13.8,45.3,74.6,7,90.5,Hands-On
+STU0185,3,3.56,AI & Data Science; Data & Systems,14.2,83.4,98.1,6,84.1,Hands-On
+STU0186,5,3.56,Data & Systems; Cloud & DevOps,23.3,69.5,78.0,14,98.5,Hands-On
+STU0187,2,2.49,Software Engineering; Data & Systems,7.7,64.9,79.4,3,89.2,Collaborative
+STU0188,8,2.43,Data & Systems; Cybersecurity & Networks,14.2,75.6,57.7,5,79.6,Visual
+STU0189,5,2.16,Software Engineering; Cloud & DevOps,12.8,67.5,68.4,4,88.4,Visual
+STU0190,9,3.4,Software Engineering; Cybersecurity & Networks,18.8,96.5,91.0,4,79.5,Reading/Theory
+STU0191,4,2.47,AI & Data Science; Data & Systems,12.8,72.7,66.4,5,56.8,Hands-On
+STU0192,8,2.51,Cybersecurity & Networks; Cloud & DevOps,10.4,89.2,78.0,2,62.1,Visual
+STU0193,4,2.92,Data & Systems; Software Engineering,19.3,82.2,89.2,4,80.5,Visual
+STU0194,9,2.21,Cloud & DevOps; Software Engineering,18.9,77.3,63.9,12,68.7,Reading/Theory
+STU0195,8,2.83,Data & Systems; AI & Data Science,14.2,52.8,92.1,10,69.8,Reading/Theory
+STU0196,2,1.2,Data & Systems; Software Engineering,18.1,55.4,78.0,5,91.9,Visual
+STU0197,8,2.77,Cybersecurity & Networks; Software Engineering,11.0,86.7,78.4,4,71.6,Visual
+STU0198,2,2.39,AI & Data Science; Software Engineering,18.0,47.8,91.9,6,85.3,Collaborative
+STU0199,3,1.91,Cloud & DevOps; Data & Systems,13.1,82.1,72.9,5,82.9,Reading/Theory
+STU0200,8,2.46,Software Engineering; Cloud & DevOps,11.3,72.7,99.0,6,81.4,Visual
+STU0201,6,1.93,Cloud & DevOps; Software Engineering,10.4,75.3,81.2,1,79.6,Visual
+STU0202,3,2.24,Software Engineering; AI & Data Science,18.2,47.0,97.8,5,85.3,Visual
+STU0203,3,2.95,Software Engineering; Cloud & DevOps,10.1,72.7,81.7,3,89.9,Hands-On
+STU0204,4,2.68,AI & Data Science; Software Engineering,18.6,62.6,78.3,5,80.0,Visual
+STU0205,2,2.28,Software Engineering; Data & Systems,13.0,66.3,71.9,4,72.3,Hands-On
+STU0206,2,1.2,AI & Data Science; Cybersecurity & Networks,11.2,48.4,52.8,3,81.6,Hands-On
+STU0207,2,2.99,Cybersecurity & Networks; Data & Systems,25.037500000000005,75.3,90.2,9,66.8,Visual
+STU0208,5,1.84,AI & Data Science; Cybersecurity & Networks,10.9,61.3,70.4,2,87.5,Visual
+STU0209,9,2.09,Data & Systems; Cloud & DevOps,10.0,85.2,76.2,5,71.6,Hands-On
+STU0210,3,1.71,AI & Data Science; Data & Systems,14.9,57.8,60.4,5,67.9,Visual
+STU0211,4,2.53,Cybersecurity & Networks; AI & Data Science,11.9,71.7,91.3,5,96.4,Visual
+STU0212,8,2.33,Software Engineering; Data & Systems,22.4,58.6,66.4,9,71.3,Reading/Theory
+STU0213,5,2.71,AI & Data Science; Data & Systems,16.0,37.5,99.0,7,100.0,Reading/Theory
+STU0214,2,2.65,AI & Data Science; Data & Systems,9.3,60.3,81.8,4,90.6,Hands-On
+STU0215,2,3.56,Cybersecurity & Networks; Cloud & DevOps,20.6,71.6,95.2,12,78.9,Visual
+STU0216,8,1.82,Software Engineering; Cybersecurity & Networks,11.5,87.5,71.1,5,63.8,Visual
+STU0217,2,1.2,Cybersecurity & Networks; Data & Systems,15.6,39.5,82.3,8,69.9,Hands-On
+STU0218,2,2.75,Software Engineering; AI & Data Science,11.8,72.7,79.8,4,59.6,Hands-On
+STU0219,8,1.74,AI & Data Science; Data & Systems,6.9,50.6,89.3,3,69.1,Reading/Theory
+STU0220,2,4.0,AI & Data Science; Data & Systems,24.3,88.4,81.2,7,88.4,Visual
+STU0221,6,2.27,AI & Data Science; Data & Systems,15.9,66.6,75.0,11,76.3,Hands-On
+STU0222,7,1.97,Data & Systems; Software Engineering,9.9,55.3,76.6,2,78.4,Hands-On
+STU0223,9,1.84,AI & Data Science; Cloud & DevOps,10.6,72.1,74.8,2,84.2,Collaborative
+STU0224,5,3.04,AI & Data Science; Software Engineering,15.1,66.4,96.9,6,84.4,Hands-On
+STU0225,4,1.84,Cloud & DevOps; Software Engineering,15.4,54.3,55.6,5,97.9,Hands-On
+STU0226,5,1.9,Cloud & DevOps; Data & Systems,18.2,72.5,68.5,11,64.5,Visual
+STU0227,2,3.05,AI & Data Science; Software Engineering,14.9,89.8,92.5,3,85.1,Hands-On
+STU0228,5,1.39,AI & Data Science; Data & Systems,11.7,72.7,72.7,5,56.5,Hands-On
+STU0229,2,3.46,AI & Data Science; Software Engineering,13.7,100.0,88.9,3,90.6,Visual
+STU0230,2,1.2,Software Engineering; Cloud & DevOps,5.1,43.1,73.4,1,60.3,Hands-On
+STU0231,7,1.86,Cybersecurity & Networks; Data & Systems,13.5,51.3,85.9,5,84.1,Collaborative
+STU0232,7,2.59,Cybersecurity & Networks; Software Engineering,15.6,71.5,78.0,8,81.0,Hands-On
+STU0233,6,1.96,Data & Systems; Cloud & DevOps,14.2,74.2,72.0,6,71.1,Hands-On
+STU0234,3,2.42,Cybersecurity & Networks; Data & Systems,17.8,68.1,62.1,8,70.6,Visual
+STU0235,4,2.43,AI & Data Science; Cloud & DevOps,5.6,93.1,63.9,3,100.0,Collaborative
+STU0236,6,2.34,Cybersecurity & Networks; AI & Data Science,14.3,95.1,63.9,6,90.0,Hands-On
+STU0237,5,1.85,AI & Data Science; Software Engineering,21.0,71.8,63.7,11,82.2,Collaborative
+STU0238,5,1.81,AI & Data Science; Software Engineering,14.2,70.5,65.2,11,74.8,Collaborative
+STU0239,7,3.65,Software Engineering; AI & Data Science,25.037500000000005,84.2,95.7,14,100.0,Hands-On
+STU0240,5,2.29,AI & Data Science; Data & Systems,6.7,66.3,78.0,3,76.2,Visual
+STU0241,5,2.45,AI & Data Science; Cloud & DevOps,18.0,69.3,64.3,5,72.7,Hands-On
+STU0242,8,2.34,Cybersecurity & Networks; Software Engineering,13.2,74.9,73.7,5,84.7,Hands-On
+STU0243,2,1.91,AI & Data Science; Cloud & DevOps,18.4,72.5,59.0,8,77.5,Visual
+STU0244,9,2.76,AI & Data Science; Cloud & DevOps,16.2,81.6,83.1,6,65.0,Visual
+STU0245,8,2.19,AI & Data Science; Cybersecurity & Networks,15.4,59.4,95.9,5,96.7,Visual
+STU0246,6,1.25,Software Engineering; Cloud & DevOps,11.1,58.8,78.0,7,89.0,Collaborative
+STU0247,7,2.43,Cybersecurity & Networks; Software Engineering,14.7,63.1,78.0,3,67.4,Hands-On
+STU0248,8,3.82,AI & Data Science; Data & Systems,25.037500000000005,98.9,82.5,14,100.0,Visual
+STU0249,6,3.28,Data & Systems; Software Engineering,14.2,72.2,83.6,11,74.6,Collaborative
+STU0250,9,1.8,Software Engineering; Cloud & DevOps,8.0,81.3,71.4,3,72.3,Collaborative
+STU0251,7,2.57,AI & Data Science; Data & Systems,12.8,88.7,80.6,3,69.6,Collaborative
+STU0252,4,1.52,AI & Data Science; Data & Systems,21.0,58.5,64.5,3,71.6,Visual
+STU0253,9,3.39,AI & Data Science; Software Engineering,18.3,78.1,90.3,3,79.6,Reading/Theory
+STU0254,7,2.74,AI & Data Science; Software Engineering,8.7,87.6,84.3,0,93.5,Hands-On
+STU0255,3,2.88,Cloud & DevOps; Software Engineering,16.1,88.4,72.3,5,81.8,Reading/Theory
+STU0256,7,1.45,Data & Systems; Cloud & DevOps,3.537499999999996,72.7,64.5,4,76.2,Visual
+STU0257,9,1.93,Data & Systems; Cloud & DevOps,14.5,72.7,84.8,7,99.2,Reading/Theory
+STU0258,3,1.67,Software Engineering; Cloud & DevOps,11.2,47.4,74.3,5,79.6,Reading/Theory
+STU0259,4,2.39,Cybersecurity & Networks; Data & Systems,15.5,55.9,70.2,6,81.3,Collaborative
+STU0260,9,2.95,Cybersecurity & Networks; Software Engineering,12.3,82.5,73.7,7,79.6,Visual
+STU0261,2,3.69,Cybersecurity & Networks; AI & Data Science,17.2,83.7,99.0,7,92.4,Collaborative
+STU0262,2,1.98,Data & Systems; Software Engineering,14.2,59.9,79.8,3,88.0,Visual
+STU0263,5,2.18,AI & Data Science; Data & Systems,16.7,85.5,84.9,6,75.1,Reading/Theory
+STU0264,6,3.29,Data & Systems; AI & Data Science,17.7,88.1,89.8,4,87.3,Visual
+STU0265,9,3.59,AI & Data Science; Software Engineering,13.9,74.9,99.0,7,88.4,Reading/Theory
+STU0266,4,3.4,Cybersecurity & Networks; Data & Systems,18.7,93.8,84.8,9,82.9,Collaborative
+STU0267,3,1.2,AI & Data Science; Software Engineering,8.1,45.3,47.3,5,79.6,Visual
+STU0268,3,2.43,AI & Data Science; Data & Systems,8.7,62.5,74.2,6,55.3,Hands-On
+STU0269,3,3.54,Cloud & DevOps; Cybersecurity & Networks,23.4,100.0,71.5,8,86.2,Visual
+STU0270,2,2.66,Data & Systems; AI & Data Science,13.7,76.7,84.6,6,100.0,Hands-On
+STU0271,3,2.81,Data & Systems; Cybersecurity & Networks,18.8,89.3,89.5,14,69.0,Reading/Theory
+STU0272,3,3.43,AI & Data Science; Cybersecurity & Networks,20.3,79.0,99.0,5,91.4,Visual
+STU0273,8,2.78,Cybersecurity & Networks; Data & Systems,16.0,84.3,84.0,5,56.9,Hands-On
+STU0274,7,3.1,AI & Data Science; Data & Systems,17.1,80.6,78.2,4,84.7,Reading/Theory
+STU0275,2,2.09,AI & Data Science; Software Engineering,14.4,83.2,77.3,5,50.8,Hands-On
+STU0276,5,1.32,Cybersecurity & Networks; Data & Systems,5.7,81.8,70.1,1,72.3,Hands-On
+STU0277,2,3.57,Software Engineering; AI & Data Science,15.6,70.5,99.0,8,100.0,Visual
+STU0278,3,2.97,AI & Data Science; Data & Systems,19.8,59.9,99.0,11,78.7,Hands-On
+STU0279,4,1.92,Cybersecurity & Networks; Cloud & DevOps,16.7,72.7,71.0,7,66.2,Reading/Theory
+STU0280,7,3.62,Cloud & DevOps; Cybersecurity & Networks,19.7,72.7,99.0,12,93.8,Hands-On
+STU0281,6,2.07,Cybersecurity & Networks; Data & Systems,10.6,73.2,71.1,5,70.4,Collaborative
+STU0282,9,2.43,Cloud & DevOps; Cybersecurity & Networks,14.2,71.1,73.4,9,82.9,Reading/Theory
+STU0283,3,2.43,Cybersecurity & Networks; Cloud & DevOps,19.1,76.9,86.0,7,79.8,Collaborative
+STU0284,3,1.2,AI & Data Science; Cloud & DevOps,5.3,52.5,60.0,3,64.1,Hands-On
+STU0285,3,2.53,Data & Systems; Cloud & DevOps,17.3,71.5,84.8,8,82.0,Hands-On
+STU0286,7,1.8,Software Engineering; AI & Data Science,11.2,62.4,73.8,4,78.9,Hands-On
+STU0287,8,2.43,AI & Data Science; Software Engineering,17.9,75.5,99.0,6,80.5,Collaborative
+STU0288,4,2.8,Cloud & DevOps; Cybersecurity & Networks,20.1,91.5,78.1,5,87.0,Collaborative
+STU0289,6,2.6,Data & Systems; AI & Data Science,17.1,86.9,78.0,5,75.6,Collaborative
+STU0290,9,3.31,Software Engineering; Cybersecurity & Networks,14.1,70.9,85.7,6,92.9,Visual
+STU0291,6,2.18,Cybersecurity & Networks; AI & Data Science,15.4,59.4,47.7,4,52.2,Collaborative
+STU0292,6,2.49,AI & Data Science; Cloud & DevOps,8.4,75.8,68.1,3,71.9,Hands-On
+STU0293,4,1.34,AI & Data Science; Software Engineering,5.6,64.7,70.4,3,63.4,Visual
+STU0294,4,1.62,Software Engineering; Data & Systems,14.2,73.7,67.9,5,77.9,Visual
+STU0295,3,3.57,AI & Data Science; Cloud & DevOps,22.3,85.0,99.0,8,92.8,Reading/Theory
+STU0296,4,1.2,AI & Data Science; Cybersecurity & Networks,22.8,71.8,53.9,13,59.3,Reading/Theory
+STU0297,9,1.2,AI & Data Science; Software Engineering,16.6,56.8,56.5,4,68.5,Reading/Theory
+STU0298,9,1.95,Data & Systems; Cloud & DevOps,12.1,64.9,86.5,4,78.2,Hands-On
+STU0299,4,2.62,Cloud & DevOps; Software Engineering,10.4,100.0,97.2,5,83.0,Collaborative
+STU0300,5,3.15,AI & Data Science; Data & Systems,17.5,91.7,85.6,3,92.6,Hands-On
+STU0301,6,3.83,AI & Data Science; Cybersecurity & Networks,23.0,100.0,79.1,6,71.4,Reading/Theory
+STU0302,5,2.37,Data & Systems; AI & Data Science,17.6,51.2,90.8,8,79.6,Hands-On
+STU0303,2,1.49,Software Engineering; Data & Systems,10.9,72.7,74.9,6,85.3,Visual
+STU0304,7,1.71,Software Engineering; Cybersecurity & Networks,14.2,40.7,67.7,7,77.3,Hands-On
+STU0305,5,3.15,Cybersecurity & Networks; Data & Systems,16.5,72.7,69.5,9,67.9,Visual
+STU0306,9,1.6,AI & Data Science; Cloud & DevOps,19.8,45.5,90.3,11,73.4,Visual
+STU0307,7,2.14,AI & Data Science; Cloud & DevOps,11.4,90.8,81.2,5,75.7,Collaborative
+STU0308,7,2.88,Software Engineering; Data & Systems,14.7,79.5,99.0,7,73.6,Visual
+STU0309,4,2.24,AI & Data Science; Software Engineering,11.3,98.7,69.4,6,87.2,Hands-On
+STU0310,5,2.69,AI & Data Science; Cybersecurity & Networks,14.2,79.3,73.7,11,64.7,Reading/Theory
+STU0311,2,3.54,Cybersecurity & Networks; AI & Data Science,13.9,89.0,84.2,8,79.8,Visual
+STU0312,5,1.52,Cloud & DevOps; AI & Data Science,12.9,82.2,71.2,5,66.1,Visual
+STU0313,5,3.4,AI & Data Science; Cybersecurity & Networks,17.6,95.7,78.0,11,93.2,Collaborative
+STU0314,2,2.99,Cloud & DevOps; Cybersecurity & Networks,15.6,76.3,96.6,7,88.4,Collaborative
+STU0315,8,2.46,Software Engineering; Data & Systems,18.7,72.7,57.8,8,90.8,Hands-On
+STU0316,8,1.57,Cybersecurity & Networks; Software Engineering,13.2,65.3,78.8,8,79.8,Hands-On
+STU0317,4,1.98,AI & Data Science; Cloud & DevOps,13.8,72.7,76.2,7,82.9,Collaborative
+STU0318,7,2.33,Cloud & DevOps; AI & Data Science,12.0,70.9,92.5,5,88.2,Hands-On
+STU0319,3,2.85,Software Engineering; Cloud & DevOps,11.5,70.5,84.9,5,72.2,Collaborative
+STU0320,6,2.8,Cloud & DevOps; Software Engineering,13.7,72.7,81.0,10,80.9,Reading/Theory
+STU0321,7,3.22,Software Engineering; AI & Data Science,23.5,57.5,76.1,14,99.0,Hands-On
+STU0322,5,1.85,Cloud & DevOps; Data & Systems,14.2,60.3,71.2,4,55.4,Hands-On
+STU0323,3,3.12,Cybersecurity & Networks; Software Engineering,18.0,64.0,78.5,4,89.6,Collaborative
+STU0324,3,2.08,Cybersecurity & Networks; Cloud & DevOps,14.9,72.7,61.3,4,68.8,Visual
+STU0325,9,1.2,Software Engineering; AI & Data Science,12.3,56.0,78.0,3,63.2,Visual
+STU0326,6,1.55,Data & Systems; Cybersecurity & Networks,14.4,66.0,52.5,7,79.6,Collaborative
+STU0327,4,2.83,Data & Systems; Cloud & DevOps,15.4,68.8,99.0,5,82.6,Visual
+STU0328,5,1.89,AI & Data Science; Software Engineering,16.2,67.6,52.6,8,57.3,Visual
+STU0329,7,2.43,Cybersecurity & Networks; Software Engineering,17.1,72.7,99.0,6,87.8,Collaborative
+STU0330,5,1.77,Cloud & DevOps; Data & Systems,21.1,52.0,84.8,9,67.3,Hands-On
+STU0331,3,3.56,Software Engineering; Cybersecurity & Networks,14.2,90.3,70.5,7,63.6,Hands-On
+STU0332,8,1.2,Cloud & DevOps; AI & Data Science,9.8,52.4,61.3,3,47.0,Hands-On
+STU0333,4,3.22,Software Engineering; Cloud & DevOps,18.6,74.6,99.0,10,63.6,Hands-On
+STU0334,5,1.85,Software Engineering; Cloud & DevOps,10.8,70.9,63.4,6,73.2,Visual
+STU0335,7,3.27,Cloud & DevOps; Cybersecurity & Networks,9.6,98.8,99.0,5,83.5,Reading/Theory
+STU0336,9,1.64,Software Engineering; AI & Data Science,13.9,69.9,77.4,3,79.6,Hands-On
+STU0337,6,1.59,Software Engineering; Data & Systems,11.8,39.7,74.9,5,92.4,Hands-On
+STU0338,2,3.3,AI & Data Science; Data & Systems,12.2,78.7,89.3,8,87.3,Hands-On
+STU0339,8,3.26,Cloud & DevOps; Data & Systems,19.5,78.1,75.3,6,72.8,Hands-On
+STU0340,5,2.35,Software Engineering; Cloud & DevOps,14.0,91.2,83.5,3,67.2,Hands-On
+STU0341,2,2.3,AI & Data Science; Cloud & DevOps,9.5,60.3,72.8,6,93.0,Reading/Theory
+STU0342,7,1.86,AI & Data Science; Data & Systems,14.2,78.8,88.3,7,92.8,Visual
+STU0343,9,1.99,AI & Data Science; Cybersecurity & Networks,14.3,69.5,81.3,6,58.9,Visual
+STU0344,4,3.86,Data & Systems; Software Engineering,18.7,100.0,87.9,10,90.9,Hands-On
+STU0345,4,2.76,Data & Systems; Software Engineering,14.3,80.5,82.9,6,92.2,Collaborative
+STU0346,8,2.48,AI & Data Science; Cybersecurity & Networks,15.8,78.2,71.1,11,78.8,Visual
+STU0347,8,2.83,Software Engineering; Cybersecurity & Networks,11.6,70.6,63.8,9,80.9,Hands-On
+STU0348,5,1.87,Data & Systems; Software Engineering,14.2,58.3,70.3,4,70.4,Reading/Theory
+STU0349,5,3.07,AI & Data Science; Cybersecurity & Networks,22.8,74.5,93.2,10,73.4,Visual
+STU0350,5,1.66,Cloud & DevOps; AI & Data Science,11.7,62.5,78.0,3,80.0,Hands-On
+STU0351,4,2.44,Cloud & DevOps; Software Engineering,10.8,87.0,71.1,6,79.4,Hands-On
+STU0352,3,1.2,Cybersecurity & Networks; Data & Systems,10.4,72.7,78.0,5,72.6,Hands-On
+STU0353,3,2.1,Cybersecurity & Networks; Data & Systems,13.3,84.2,65.2,4,76.8,Collaborative
+STU0354,3,3.52,AI & Data Science; Data & Systems,14.5,72.7,90.3,4,97.1,Visual
+STU0355,3,3.23,Software Engineering; Data & Systems,20.2,97.6,69.0,9,80.4,Visual
+STU0356,6,3.61,Software Engineering; Data & Systems,11.8,91.5,67.5,5,95.4,Visual
+STU0357,7,1.2,AI & Data Science; Software Engineering,14.2,51.2,69.6,2,52.8,Visual
+STU0358,5,2.17,Software Engineering; Cloud & DevOps,10.0,86.4,83.2,2,69.6,Visual
+STU0359,8,2.84,AI & Data Science; Data & Systems,16.6,75.1,69.0,8,71.7,Hands-On
+STU0360,2,2.12,Cloud & DevOps; Data & Systems,14.4,78.9,78.0,8,83.3,Hands-On
+STU0361,9,1.2,Software Engineering; Cybersecurity & Networks,9.8,75.0,57.8,1,83.8,Reading/Theory
+STU0362,8,2.0,Cloud & DevOps; Software Engineering,20.1,73.4,63.6,12,58.8,Hands-On
+STU0363,5,2.36,AI & Data Science; Data & Systems,17.9,100.0,70.6,6,75.0,Hands-On
+STU0364,5,3.81,AI & Data Science; Cloud & DevOps,23.3,88.3,99.0,6,97.6,Reading/Theory
+STU0365,5,2.69,Software Engineering; AI & Data Science,12.5,86.3,79.9,9,79.6,Reading/Theory
+STU0366,9,1.91,AI & Data Science; Cloud & DevOps,16.9,74.6,86.9,6,58.1,Visual
+STU0367,6,2.9,AI & Data Science; Data & Systems,14.2,69.1,74.9,4,92.8,Reading/Theory
+STU0368,8,1.77,AI & Data Science; Cloud & DevOps,16.4,53.0,88.0,7,69.2,Hands-On
+STU0369,2,2.67,AI & Data Science; Software Engineering,14.2,75.9,90.3,8,78.4,Hands-On
+STU0370,5,2.37,AI & Data Science; Software Engineering,13.0,76.0,80.7,9,62.6,Collaborative
+STU0371,5,2.83,AI & Data Science; Software Engineering,20.0,81.8,77.4,7,92.2,Visual
+STU0372,5,2.65,AI & Data Science; Data & Systems,9.0,72.0,90.9,4,93.2,Reading/Theory
+STU0373,3,2.43,Software Engineering; Cloud & DevOps,13.9,91.9,73.9,1,64.7,Visual
+STU0374,4,1.92,Cybersecurity & Networks; Cloud & DevOps,17.6,60.9,72.2,8,73.6,Hands-On
+STU0375,9,2.76,AI & Data Science; Data & Systems,10.8,83.2,86.1,4,94.4,Reading/Theory
+STU0376,3,2.37,AI & Data Science; Data & Systems,12.5,66.9,78.2,7,72.1,Hands-On
+STU0377,7,1.58,AI & Data Science; Cloud & DevOps,13.5,40.4,67.9,8,87.3,Visual
+STU0378,5,2.2,Software Engineering; Cybersecurity & Networks,14.2,71.0,66.2,9,87.1,Hands-On
+STU0379,2,2.88,AI & Data Science; Data & Systems,16.0,86.9,86.5,7,77.2,Reading/Theory
+STU0380,6,2.32,Cybersecurity & Networks; Software Engineering,21.4,59.9,60.4,12,84.6,Hands-On
+STU0381,4,2.11,Software Engineering; Cloud & DevOps,10.2,71.9,75.1,3,85.1,Visual
+STU0382,9,3.03,Cybersecurity & Networks; Software Engineering,14.2,74.8,90.4,8,80.7,Hands-On
+STU0383,8,2.6,Cloud & DevOps; AI & Data Science,14.2,82.5,78.7,4,70.2,Visual
+STU0384,3,2.43,Cloud & DevOps; AI & Data Science,15.6,69.3,71.0,2,73.0,Visual
+STU0385,6,2.92,Data & Systems; AI & Data Science,20.1,66.0,91.1,8,65.0,Hands-On
+STU0386,6,2.28,Cloud & DevOps; Software Engineering,10.1,77.6,83.5,4,79.4,Visual
+STU0387,5,1.97,AI & Data Science; Data & Systems,14.2,77.9,97.9,5,71.5,Hands-On
+STU0388,8,3.27,AI & Data Science; Cloud & DevOps,17.6,72.3,91.3,7,100.0,Visual
+STU0389,4,2.59,Software Engineering; Cloud & DevOps,18.3,60.5,67.2,12,72.4,Hands-On
+STU0390,8,2.16,Software Engineering; AI & Data Science,16.2,63.9,65.4,6,79.6,Visual
+STU0391,2,2.14,AI & Data Science; Cloud & DevOps,7.2,74.0,78.0,4,78.8,Hands-On
+STU0392,3,1.2,AI & Data Science; Cybersecurity & Networks,8.6,73.2,57.5,3,78.9,Visual
+STU0393,9,2.42,AI & Data Science; Data & Systems,14.2,77.3,88.9,6,92.6,Hands-On
+STU0394,2,2.28,AI & Data Science; Cybersecurity & Networks,13.1,56.3,85.1,10,92.4,Visual
+STU0395,5,2.96,Cloud & DevOps; Software Engineering,15.6,81.0,92.8,8,97.2,Hands-On
+STU0396,6,2.84,AI & Data Science; Data & Systems,21.9,76.5,85.3,7,90.7,Visual
+STU0397,9,2.46,Software Engineering; Cybersecurity & Networks,19.8,70.0,82.1,5,99.9,Hands-On
+STU0398,6,1.2,AI & Data Science; Data & Systems,14.2,32.9,58.7,3,65.7,Visual
+STU0399,7,2.99,AI & Data Science; Data & Systems,13.1,89.9,73.0,4,73.8,Visual
+STU0400,2,2.14,Software Engineering; Cloud & DevOps,14.5,55.2,74.2,9,64.1,Visual
+STU0401,4,2.85,AI & Data Science; Cloud & DevOps,19.0,80.8,76.2,8,79.6,Collaborative
+STU0402,3,1.78,Cybersecurity & Networks; Software Engineering,13.1,59.3,77.1,2,91.2,Hands-On
+STU0403,8,2.43,Cybersecurity & Networks; Cloud & DevOps,19.9,64.1,99.0,12,77.6,Visual
+STU0404,9,1.2,Cybersecurity & Networks; Cloud & DevOps,3.537499999999996,65.2,66.1,7,81.4,Hands-On
+STU0405,6,2.32,Software Engineering; Data & Systems,13.6,77.2,80.3,7,52.8,Hands-On
+STU0406,8,2.49,Data & Systems; AI & Data Science,12.9,63.4,75.5,9,63.1,Reading/Theory
+STU0407,6,1.52,Data & Systems; AI & Data Science,7.6,65.1,64.8,2,69.8,Collaborative
+STU0408,9,2.35,AI & Data Science; Data & Systems,18.9,75.4,67.4,6,78.5,Reading/Theory
+STU0409,2,2.61,AI & Data Science; Data & Systems,19.7,86.3,87.9,7,69.2,Visual
+STU0410,3,3.12,Cybersecurity & Networks; AI & Data Science,9.8,78.6,74.0,5,85.8,Reading/Theory
+STU0411,3,2.19,Cloud & DevOps; Software Engineering,10.1,58.7,83.6,0,73.2,Hands-On
+STU0412,8,2.43,AI & Data Science; Data & Systems,19.8,71.6,99.0,6,95.1,Reading/Theory
+STU0413,9,2.85,AI & Data Science; Software Engineering,17.8,72.7,88.4,6,88.1,Visual
+STU0414,9,2.43,Software Engineering; Cybersecurity & Networks,21.1,100.0,84.1,8,75.2,Hands-On
+STU0415,9,1.22,AI & Data Science; Cloud & DevOps,10.3,70.3,80.8,3,73.4,Visual
+STU0416,4,2.43,Cybersecurity & Networks; AI & Data Science,16.8,86.8,87.9,4,79.6,Visual
+STU0417,3,1.2,Cloud & DevOps; Data & Systems,11.9,59.5,75.5,2,46.1,Hands-On
+STU0418,7,2.89,Cloud & DevOps; Cybersecurity & Networks,14.4,78.5,79.6,8,100.0,Visual
+STU0419,5,1.84,Cloud & DevOps; Software Engineering,13.0,64.4,85.0,5,72.9,Hands-On
+STU0420,5,3.14,Software Engineering; AI & Data Science,15.6,74.4,78.0,4,86.2,Hands-On
+STU0421,3,2.74,Cloud & DevOps; Software Engineering,8.5,66.9,85.7,4,82.1,Collaborative
+STU0422,4,2.38,AI & Data Science; Cybersecurity & Networks,14.2,96.6,75.9,5,79.6,Reading/Theory
+STU0423,8,3.47,Cybersecurity & Networks; Data & Systems,11.5,73.1,97.7,5,93.6,Collaborative
+STU0424,4,2.43,Cybersecurity & Networks; Software Engineering,7.5,57.2,68.3,5,69.4,Hands-On
+STU0425,3,2.26,AI & Data Science; Data & Systems,12.1,75.0,76.4,4,73.7,Collaborative
+STU0426,4,3.8,Cybersecurity & Networks; Software Engineering,19.7,86.4,99.0,10,80.5,Visual
+STU0427,4,2.68,Software Engineering; Cloud & DevOps,13.8,68.6,89.6,4,80.2,Hands-On
+STU0428,4,3.32,AI & Data Science; Data & Systems,18.8,73.5,88.5,9,62.6,Visual
+STU0429,5,1.95,AI & Data Science; Software Engineering,10.4,89.4,57.4,7,72.4,Hands-On
+STU0430,7,2.04,AI & Data Science; Software Engineering,12.2,68.9,80.1,3,78.3,Hands-On
+STU0431,7,3.39,AI & Data Science; Software Engineering,20.8,92.1,88.6,6,94.9,Hands-On
+STU0432,2,3.57,AI & Data Science; Software Engineering,14.2,88.5,74.2,5,84.6,Hands-On
+STU0433,9,1.49,AI & Data Science; Data & Systems,7.9,74.7,81.7,7,83.6,Collaborative
+STU0434,7,3.09,Software Engineering; Cloud & DevOps,19.9,84.0,90.2,6,100.0,Collaborative
+STU0435,8,2.81,AI & Data Science; Data & Systems,12.8,82.7,85.8,4,78.5,Reading/Theory
+STU0436,2,2.93,AI & Data Science; Data & Systems,19.4,90.6,67.7,7,62.4,Hands-On
+STU0437,2,3.35,Cloud & DevOps; AI & Data Science,9.4,100.0,87.4,4,99.1,Visual
+STU0438,5,1.92,Software Engineering; Data & Systems,11.2,84.7,74.5,6,80.7,Visual
+STU0439,3,1.79,Software Engineering; Cybersecurity & Networks,12.8,74.7,75.7,7,60.3,Collaborative
+STU0440,8,1.26,Data & Systems; Software Engineering,11.9,66.3,63.6,5,76.2,Hands-On
+STU0441,7,1.87,Software Engineering; AI & Data Science,18.5,59.1,55.5,11,99.6,Hands-On
+STU0442,8,2.43,Software Engineering; Cloud & DevOps,12.3,53.4,86.4,7,80.8,Visual
+STU0443,5,3.41,Data & Systems; Software Engineering,15.0,100.0,91.0,7,84.1,Hands-On
+STU0444,9,2.79,Cybersecurity & Networks; AI & Data Science,19.1,57.6,78.0,4,64.1,Reading/Theory
+STU0445,3,2.67,AI & Data Science; Data & Systems,16.4,77.6,85.3,8,71.0,Reading/Theory
+STU0446,9,3.08,Software Engineering; Cybersecurity & Networks,9.6,68.8,70.4,3,78.4,Hands-On
+STU0447,4,2.55,AI & Data Science; Cybersecurity & Networks,11.4,80.9,91.6,6,95.1,Collaborative
+STU0448,6,1.95,Cybersecurity & Networks; Software Engineering,12.7,50.0,74.2,11,92.9,Reading/Theory
+STU0449,5,1.92,Cloud & DevOps; Data & Systems,18.0,56.4,74.8,7,73.1,Collaborative
+STU0450,3,3.92,AI & Data Science; Cloud & DevOps,25.037500000000005,82.1,88.1,14,89.2,Hands-On
+STU0451,4,2.47,Cybersecurity & Networks; Cloud & DevOps,15.7,66.4,76.7,6,77.9,Collaborative
+STU0452,3,3.27,Software Engineering; Cybersecurity & Networks,14.6,96.9,87.8,6,74.2,Visual
+STU0453,3,3.9,Software Engineering; Data & Systems,16.0,72.7,72.4,9,99.8,Visual
+STU0454,8,3.61,AI & Data Science; Cloud & DevOps,20.5,67.6,99.0,12,78.3,Hands-On
+STU0455,8,2.22,AI & Data Science; Data & Systems,15.0,84.1,77.5,8,76.4,Visual
+STU0456,2,1.61,AI & Data Science; Software Engineering,11.5,46.5,65.7,6,67.0,Reading/Theory
+STU0457,6,1.69,Software Engineering; Data & Systems,12.0,56.2,76.6,5,74.7,Collaborative
+STU0458,9,3.35,Cloud & DevOps; Data & Systems,20.7,81.5,99.0,7,79.6,Hands-On
+STU0459,2,2.23,Software Engineering; Cybersecurity & Networks,8.8,74.5,92.0,4,64.5,Collaborative
+STU0460,8,1.97,AI & Data Science; Data & Systems,15.2,69.3,66.0,2,86.5,Reading/Theory
+STU0461,8,2.43,Cloud & DevOps; Software Engineering,14.3,74.6,55.3,6,76.5,Reading/Theory
+STU0462,9,3.29,Software Engineering; Data & Systems,25.037500000000005,68.4,93.3,8,100.0,Collaborative
+STU0463,6,2.43,AI & Data Science; Data & Systems,18.8,86.8,92.0,9,74.7,Hands-On
+STU0464,5,1.2,AI & Data Science; Data & Systems,10.8,41.8,75.6,4,59.0,Reading/Theory
+STU0465,3,1.71,AI & Data Science; Data & Systems,6.9,80.1,67.1,5,81.1,Collaborative
+STU0466,6,2.12,Cybersecurity & Networks; AI & Data Science,14.7,59.4,74.0,4,59.6,Hands-On
+STU0467,9,2.42,AI & Data Science; Data & Systems,20.3,60.3,86.6,6,72.0,Collaborative
+STU0468,4,2.21,Software Engineering; AI & Data Science,14.8,57.8,88.6,7,97.1,Visual
+STU0469,4,1.2,AI & Data Science; Data & Systems,14.2,48.8,74.0,7,55.1,Visual
+STU0470,2,1.93,Data & Systems; Cybersecurity & Networks,13.3,54.5,68.6,3,79.6,Reading/Theory
+STU0471,2,2.92,Cybersecurity & Networks; Cloud & DevOps,13.3,71.5,70.2,7,68.4,Hands-On
+STU0472,2,2.89,Data & Systems; Cybersecurity & Networks,13.4,80.8,79.8,1,81.9,Hands-On
+STU0473,8,2.82,Cloud & DevOps; Data & Systems,20.0,58.3,85.0,8,81.0,Visual
+STU0474,2,1.22,Cloud & DevOps; Data & Systems,4.1,49.6,51.1,3,79.6,Hands-On
+STU0475,9,1.36,Cybersecurity & Networks; AI & Data Science,9.7,49.7,71.8,4,79.3,Visual
+STU0476,8,3.36,Software Engineering; Cloud & DevOps,12.1,57.5,92.3,10,84.7,Hands-On
+STU0477,7,2.13,Data & Systems; Cybersecurity & Networks,15.7,80.1,74.5,4,53.7,Visual
+STU0478,9,1.51,AI & Data Science; Data & Systems,8.1,67.0,79.4,2,68.6,Hands-On
+STU0479,7,2.76,AI & Data Science; Data & Systems,15.8,93.7,61.3,8,78.9,Visual
+STU0480,5,2.06,Cybersecurity & Networks; Software Engineering,17.7,66.2,59.5,5,76.4,Hands-On
+STU0481,4,2.36,Cloud & DevOps; Cybersecurity & Networks,11.4,72.7,93.5,4,80.7,Collaborative
+STU0482,5,1.2,Cloud & DevOps; Data & Systems,12.0,70.4,68.0,10,84.4,Visual
+STU0483,9,1.31,Cloud & DevOps; Cybersecurity & Networks,13.0,47.6,80.5,3,62.9,Collaborative
+STU0484,3,2.38,Data & Systems; Cybersecurity & Networks,13.2,100.0,78.0,3,70.2,Visual
+STU0485,8,2.38,Software Engineering; Cybersecurity & Networks,13.3,76.1,79.3,2,89.2,Hands-On
+STU0486,8,3.73,Software Engineering; AI & Data Science,18.8,93.6,94.5,7,72.3,Hands-On
+STU0487,3,1.82,Cybersecurity & Networks; Software Engineering,8.9,29.8,78.0,3,80.0,Collaborative
+STU0488,7,3.48,Data & Systems; Cybersecurity & Networks,17.3,92.0,86.8,7,91.1,Visual
+STU0489,3,2.67,AI & Data Science; Data & Systems,18.7,67.7,78.0,4,79.9,Hands-On
+STU0490,3,2.32,Software Engineering; Data & Systems,14.4,76.0,61.8,8,78.8,Hands-On
+STU0491,8,3.48,Cybersecurity & Networks; Data & Systems,14.9,100.0,99.0,8,91.1,Collaborative
+STU0492,6,3.11,Software Engineering; Cybersecurity & Networks,20.2,71.6,68.7,11,100.0,Visual
+STU0493,8,3.47,Data & Systems; Cloud & DevOps,13.8,93.3,81.1,9,91.6,Hands-On
+STU0494,6,2.13,Cybersecurity & Networks; Data & Systems,7.3,68.4,86.0,2,79.6,Hands-On
+STU0495,2,1.94,AI & Data Science; Cybersecurity & Networks,16.2,67.2,85.4,9,81.5,Visual
+STU0496,9,2.4,Data & Systems; AI & Data Science,23.3,57.4,95.7,6,74.6,Hands-On
+STU0497,7,1.66,Cybersecurity & Networks; AI & Data Science,14.2,43.2,82.6,9,56.2,Hands-On
+STU0498,9,3.09,Software Engineering; Cybersecurity & Networks,15.0,85.7,89.1,6,71.5,Hands-On
+STU0499,2,2.5,Software Engineering; Cloud & DevOps,12.2,81.4,68.2,5,87.4,Visual
+STU0500,5,2.16,Software Engineering; Cybersecurity & Networks,14.2,62.8,66.6,3,52.0,Visual
+STU0501,2,2.36,Software Engineering; Data & Systems,14.3,73.6,86.3,5,73.5,Visual
+STU0502,3,3.06,AI & Data Science; Data & Systems,12.8,80.4,64.3,10,72.0,Visual
+STU0503,9,2.8,Cloud & DevOps; Data & Systems,23.3,60.5,96.5,7,94.5,Reading/Theory
+STU0504,9,3.61,AI & Data Science; Data & Systems,19.2,80.5,73.6,10,100.0,Hands-On
+STU0505,9,3.29,Cloud & DevOps; Cybersecurity & Networks,10.5,88.7,83.2,2,68.4,Reading/Theory
+STU0506,2,2.9,Software Engineering; Data & Systems,23.5,51.0,98.5,6,68.9,Visual
+STU0507,2,2.51,AI & Data Science; Cybersecurity & Networks,17.0,64.2,68.5,4,84.1,Hands-On
+STU0508,4,2.78,Cloud & DevOps; Software Engineering,20.2,54.4,82.7,12,89.2,Visual
+STU0509,6,2.43,Software Engineering; Cloud & DevOps,12.8,55.8,81.6,8,100.0,Visual
+STU0510,5,2.43,Software Engineering; Cloud & DevOps,18.3,70.7,51.5,4,86.9,Collaborative
+STU0511,2,2.85,Data & Systems; Cloud & DevOps,10.4,85.7,71.3,4,84.1,Visual
+STU0512,7,3.19,AI & Data Science; Software Engineering,17.4,72.4,81.6,8,90.9,Hands-On
+STU0513,6,2.86,AI & Data Science; Cybersecurity & Networks,17.2,63.6,87.0,5,86.5,Visual
+STU0514,6,1.72,Data & Systems; Cloud & DevOps,9.6,53.4,63.3,3,71.1,Reading/Theory
+STU0515,7,1.21,AI & Data Science; Data & Systems,8.4,67.6,70.9,4,92.1,Hands-On
+STU0516,6,3.14,Cybersecurity & Networks; Data & Systems,18.8,72.7,78.8,2,83.1,Visual
+STU0517,9,2.22,Software Engineering; Cybersecurity & Networks,13.4,67.5,77.3,1,94.3,Hands-On
+STU0518,3,3.96,AI & Data Science; Cybersecurity & Networks,18.7,87.3,97.3,5,98.2,Hands-On
+STU0519,3,3.25,AI & Data Science; Data & Systems,20.5,75.3,69.7,5,84.9,Reading/Theory
+STU0520,3,2.62,Software Engineering; AI & Data Science,17.5,59.3,83.3,7,68.9,Visual
+STU0521,9,2.52,AI & Data Science; Cloud & DevOps,12.7,71.9,88.3,8,78.8,Hands-On
+STU0522,4,2.94,Software Engineering; Cloud & DevOps,14.2,71.7,94.8,4,79.6,Collaborative
+STU0523,3,2.48,Data & Systems; AI & Data Science,15.3,42.6,77.5,7,80.9,Hands-On
+STU0524,2,1.98,AI & Data Science; Software Engineering,11.3,79.8,78.2,8,87.3,Visual
+STU0525,2,3.66,Software Engineering; Data & Systems,16.8,82.6,79.2,9,73.8,Collaborative
+STU0526,8,3.22,AI & Data Science; Cybersecurity & Networks,14.2,87.5,78.8,8,82.0,Collaborative
+STU0527,8,1.5,Cybersecurity & Networks; AI & Data Science,14.2,68.6,57.6,7,84.4,Visual
+STU0528,2,3.38,Cloud & DevOps; AI & Data Science,14.8,82.8,99.0,3,86.7,Hands-On
+STU0529,2,2.4,AI & Data Science; Data & Systems,14.2,60.1,35.3,4,75.9,Collaborative
+STU0530,7,1.86,Data & Systems; AI & Data Science,12.3,88.6,69.6,4,81.4,Visual
+STU0531,4,2.67,Cloud & DevOps; Software Engineering,15.8,69.0,93.0,13,76.0,Collaborative
+STU0532,9,2.38,AI & Data Science; Cybersecurity & Networks,13.1,68.9,69.6,5,64.5,Hands-On
+STU0533,7,3.01,Software Engineering; Data & Systems,18.5,58.1,88.0,10,95.2,Hands-On
+STU0534,4,2.5,AI & Data Science; Cloud & DevOps,22.9,68.4,78.0,9,65.0,Hands-On
+STU0535,5,2.43,Software Engineering; Cybersecurity & Networks,15.1,65.7,72.9,7,76.7,Reading/Theory
+STU0536,8,2.43,Cybersecurity & Networks; Cloud & DevOps,14.2,75.6,94.2,4,96.9,Hands-On
+STU0537,6,1.84,Cybersecurity & Networks; Software Engineering,15.3,81.5,63.4,7,71.1,Reading/Theory
+STU0538,3,2.88,Cloud & DevOps; Software Engineering,15.2,81.1,74.1,3,63.6,Collaborative
+STU0539,7,3.25,Cybersecurity & Networks; Data & Systems,15.4,80.8,97.0,5,76.9,Collaborative
+STU0540,7,3.31,Software Engineering; Data & Systems,11.6,100.0,81.4,2,84.5,Visual
+STU0541,6,2.43,Cybersecurity & Networks; Software Engineering,14.2,66.1,72.4,4,98.0,Visual
+STU0542,3,2.36,Software Engineering; AI & Data Science,16.3,82.6,41.5,7,86.4,Hands-On
+STU0543,7,2.43,Cloud & DevOps; Data & Systems,11.9,84.4,61.3,6,56.8,Hands-On
+STU0544,2,1.84,Software Engineering; Cloud & DevOps,10.9,69.5,73.8,5,90.2,Hands-On
+STU0545,6,1.23,AI & Data Science; Cybersecurity & Networks,9.0,57.0,71.3,5,81.2,Visual
+STU0546,2,2.44,Cloud & DevOps; AI & Data Science,14.7,76.2,71.1,2,70.6,Collaborative
+STU0547,6,2.79,Software Engineering; AI & Data Science,17.1,74.9,82.3,8,100.0,Visual
+STU0548,6,1.96,Cybersecurity & Networks; Cloud & DevOps,9.0,62.1,76.7,5,89.5,Hands-On
+STU0549,9,2.43,Cybersecurity & Networks; Cloud & DevOps,8.5,60.8,60.3,4,72.8,Hands-On
+STU0550,2,1.52,Cybersecurity & Networks; Cloud & DevOps,11.7,63.1,76.1,4,90.7,Collaborative
+STU0551,8,1.99,AI & Data Science; Data & Systems,14.3,52.5,71.6,8,80.3,Collaborative
+STU0552,6,2.77,Software Engineering; Data & Systems,15.2,63.9,96.4,6,83.8,Visual
+STU0553,3,2.0,Data & Systems; Software Engineering,10.7,72.7,73.2,5,75.2,Hands-On
+STU0554,2,2.11,Cybersecurity & Networks; AI & Data Science,10.5,95.6,84.2,7,85.7,Visual
+STU0555,5,2.66,Software Engineering; Data & Systems,20.1,75.7,92.0,6,90.1,Collaborative
+STU0556,4,3.67,Cloud & DevOps; Software Engineering,14.2,86.4,95.7,5,100.0,Hands-On
+STU0557,6,1.2,AI & Data Science; Data & Systems,10.3,68.3,78.0,3,59.1,Reading/Theory
+STU0558,8,2.22,Cybersecurity & Networks; AI & Data Science,16.2,60.9,87.1,3,89.9,Hands-On
+STU0559,4,2.51,Software Engineering; Cybersecurity & Networks,14.2,54.8,99.0,8,72.9,Visual
+STU0560,3,1.52,AI & Data Science; Cybersecurity & Networks,15.0,57.6,73.4,11,74.5,Hands-On
+STU0561,9,1.2,Software Engineering; Data & Systems,13.2,81.1,59.4,4,90.1,Visual
+STU0562,5,2.17,Data & Systems; Cybersecurity & Networks,12.7,82.7,92.5,7,79.6,Hands-On
+STU0563,4,2.22,Data & Systems; AI & Data Science,11.2,71.9,82.8,6,74.6,Hands-On
+STU0564,3,1.2,AI & Data Science; Software Engineering,12.2,56.3,58.1,5,76.8,Collaborative
+STU0565,8,1.71,Software Engineering; Cybersecurity & Networks,11.6,49.6,79.8,3,88.0,Visual
+STU0566,7,2.35,Cloud & DevOps; Software Engineering,19.5,83.0,56.5,8,100.0,Visual
+STU0567,2,3.25,Software Engineering; Data & Systems,14.0,72.7,79.2,8,78.6,Hands-On
+STU0568,5,2.43,Software Engineering; Data & Systems,12.1,46.6,66.9,8,56.5,Hands-On
+STU0569,4,3.39,Software Engineering; Cloud & DevOps,21.1,55.2,84.9,9,95.8,Reading/Theory
+STU0570,6,3.78,AI & Data Science; Software Engineering,22.3,96.9,84.6,10,98.2,Collaborative
+STU0571,3,3.8,AI & Data Science; Software Engineering,13.2,61.6,91.4,3,95.6,Reading/Theory
+STU0572,3,3.62,Software Engineering; Data & Systems,14.1,79.0,99.0,6,79.3,Visual
+STU0573,8,1.62,Software Engineering; AI & Data Science,14.2,81.5,84.8,7,80.8,Collaborative
+STU0574,2,2.85,AI & Data Science; Cybersecurity & Networks,16.5,96.7,88.5,10,86.7,Reading/Theory
+STU0575,6,2.95,AI & Data Science; Software Engineering,10.1,88.8,95.3,5,91.3,Collaborative
+STU0576,6,3.0,AI & Data Science; Data & Systems,13.1,81.2,70.9,3,60.9,Hands-On
+STU0577,4,1.45,Data & Systems; Cloud & DevOps,12.0,81.4,55.6,4,91.5,Collaborative
+STU0578,6,2.7,Data & Systems; Cloud & DevOps,14.9,86.3,68.0,3,94.1,Hands-On
+STU0579,7,1.85,Software Engineering; Data & Systems,8.6,71.4,65.9,3,86.8,Hands-On
+STU0580,5,1.2,Cloud & DevOps; Data & Systems,9.7,46.4,70.8,4,63.5,Hands-On
+STU0581,9,3.78,Cloud & DevOps; Software Engineering,21.1,89.9,78.8,6,96.7,Hands-On
+STU0582,8,3.07,Software Engineering; Data & Systems,16.8,93.4,86.2,9,90.9,Reading/Theory
+STU0583,5,3.28,Cybersecurity & Networks; Software Engineering,11.6,71.1,85.3,3,90.6,Collaborative
+STU0584,6,1.77,Cloud & DevOps; Software Engineering,13.8,72.7,69.6,3,73.3,Hands-On
+STU0585,4,2.43,AI & Data Science; Data & Systems,13.9,71.3,99.0,5,87.2,Hands-On
+STU0586,5,2.71,Software Engineering; Cloud & DevOps,13.6,66.1,75.9,7,78.6,Hands-On
+STU0587,9,1.2,Software Engineering; AI & Data Science,9.1,72.5,48.7,4,89.3,Visual
+STU0588,5,3.91,Software Engineering; Cybersecurity & Networks,25.037500000000005,95.6,86.0,10,100.0,Visual
+STU0589,9,1.82,AI & Data Science; Cybersecurity & Networks,10.0,59.6,79.0,6,69.5,Hands-On
+STU0590,7,2.17,Cybersecurity & Networks; Data & Systems,16.6,100.0,76.2,7,87.1,Reading/Theory
+STU0591,8,1.34,AI & Data Science; Data & Systems,14.8,35.8,51.1,7,76.1,Hands-On
+STU0592,5,1.32,Software Engineering; Data & Systems,14.2,72.7,73.0,4,75.4,Visual
+STU0593,5,2.98,AI & Data Science; Data & Systems,15.2,72.2,96.7,4,91.8,Hands-On
+STU0594,8,2.27,AI & Data Science; Software Engineering,14.2,68.6,88.4,8,78.6,Hands-On
+STU0595,9,1.79,Cybersecurity & Networks; Data & Systems,15.2,46.2,65.8,7,86.1,Hands-On
+STU0596,8,1.66,Data & Systems; Cybersecurity & Networks,14.1,61.0,59.8,10,84.5,Hands-On
+STU0597,3,1.61,AI & Data Science; Cloud & DevOps,6.5,45.0,82.5,4,85.6,Hands-On
+STU0598,2,1.98,AI & Data Science; Software Engineering,10.8,74.7,82.6,4,68.1,Hands-On
+STU0599,5,2.59,Software Engineering; Cybersecurity & Networks,8.9,87.8,68.3,6,76.4,Collaborative
+STU0600,3,2.98,AI & Data Science; Cybersecurity & Networks,10.4,68.8,71.3,1,92.6,Visual
+STU0601,5,2.63,Software Engineering; Data & Systems,18.6,69.8,70.9,5,73.4,Hands-On
+STU0602,6,3.26,Cloud & DevOps; Cybersecurity & Networks,13.3,74.5,94.2,10,76.3,Collaborative
+STU0603,3,1.57,Cybersecurity & Networks; Cloud & DevOps,8.8,72.7,73.2,4,63.6,Visual
+STU0604,9,3.01,AI & Data Science; Software Engineering,19.7,67.5,82.6,8,82.9,Reading/Theory
+STU0605,6,3.07,AI & Data Science; Data & Systems,18.2,85.3,88.6,6,93.8,Hands-On
+STU0606,4,1.48,AI & Data Science; Cloud & DevOps,13.8,51.9,48.5,8,68.7,Hands-On
+STU0607,3,1.92,Cybersecurity & Networks; Data & Systems,14.2,68.0,80.4,7,79.6,Visual
+STU0608,7,2.06,Cloud & DevOps; Software Engineering,12.6,56.4,69.5,7,89.8,Collaborative
+STU0609,9,2.43,Cybersecurity & Networks; Software Engineering,9.2,84.0,78.0,4,65.6,Reading/Theory
+STU0610,7,3.26,Data & Systems; Cybersecurity & Networks,11.0,87.3,88.2,5,100.0,Visual
+STU0611,7,1.8,Cybersecurity & Networks; Data & Systems,12.9,70.7,73.4,4,89.4,Hands-On
+STU0612,5,2.46,AI & Data Science; Data & Systems,11.3,87.7,75.2,2,91.9,Hands-On
+STU0613,2,1.5,Cloud & DevOps; Data & Systems,16.0,84.1,78.0,1,74.2,Hands-On
+STU0614,4,2.68,Cloud & DevOps; Cybersecurity & Networks,14.2,63.1,85.7,1,91.6,Hands-On
+STU0615,4,1.68,AI & Data Science; Cybersecurity & Networks,13.6,58.4,78.0,7,48.9,Collaborative
+STU0616,9,3.19,AI & Data Science; Data & Systems,18.2,83.3,99.0,7,79.9,Visual
+STU0617,9,1.87,AI & Data Science; Data & Systems,15.1,57.5,45.2,4,69.9,Hands-On
+STU0618,2,2.97,AI & Data Science; Data & Systems,14.3,89.9,72.0,5,54.9,Visual
+STU0619,9,2.53,Data & Systems; Software Engineering,16.6,77.2,85.5,10,84.5,Hands-On
+STU0620,4,2.15,Cybersecurity & Networks; Software Engineering,16.4,72.7,52.5,7,74.1,Hands-On
+STU0621,9,2.09,AI & Data Science; Data & Systems,13.1,78.7,64.0,5,69.0,Hands-On
+STU0622,8,2.17,Software Engineering; Data & Systems,15.2,62.9,74.9,7,84.8,Visual
+STU0623,8,2.53,Cloud & DevOps; AI & Data Science,13.2,80.1,84.0,2,74.4,Visual
+STU0624,6,1.84,AI & Data Science; Cybersecurity & Networks,15.8,81.0,62.4,7,63.7,Collaborative
+STU0625,7,1.98,Software Engineering; Data & Systems,9.1,69.1,64.1,2,78.6,Collaborative
+STU0626,3,1.2,Cybersecurity & Networks; AI & Data Science,11.3,51.0,48.6,6,66.8,Reading/Theory
+STU0627,7,3.62,AI & Data Science; Cloud & DevOps,24.5,95.8,83.1,12,69.6,Hands-On
+STU0628,5,2.57,AI & Data Science; Cloud & DevOps,12.2,73.7,83.5,4,88.9,Visual
+STU0629,4,1.7,Cybersecurity & Networks; Software Engineering,19.4,58.5,65.2,10,98.3,Visual
+STU0630,8,1.2,Cybersecurity & Networks; Data & Systems,14.4,63.6,66.1,7,70.2,Visual
+STU0631,9,2.82,Cybersecurity & Networks; Data & Systems,14.7,100.0,78.0,1,87.9,Collaborative
+STU0632,7,3.23,Software Engineering; Cloud & DevOps,10.8,82.2,93.8,6,92.0,Hands-On
+STU0633,7,1.5,Software Engineering; Cloud & DevOps,14.2,66.2,74.0,7,83.6,Reading/Theory
+STU0634,9,2.1,AI & Data Science; Data & Systems,15.3,72.1,89.3,3,78.4,Collaborative
+STU0635,3,1.89,AI & Data Science; Software Engineering,12.7,64.1,65.5,5,77.3,Hands-On
+STU0636,6,3.3,Cybersecurity & Networks; AI & Data Science,19.5,83.0,78.0,3,84.9,Hands-On
+STU0637,8,3.06,AI & Data Science; Software Engineering,16.9,78.8,98.8,8,82.6,Hands-On
+STU0638,8,3.42,Software Engineering; AI & Data Science,11.5,89.3,75.8,4,81.1,Visual
+STU0639,5,1.2,Data & Systems; Cloud & DevOps,10.5,33.0,58.6,5,79.6,Hands-On
+STU0640,3,2.12,Cybersecurity & Networks; Data & Systems,10.0,89.8,81.3,5,74.5,Hands-On
+STU0641,9,1.2,AI & Data Science; Cybersecurity & Networks,14.4,50.6,88.8,4,58.2,Collaborative
+STU0642,9,3.57,Software Engineering; Cybersecurity & Networks,12.1,78.3,99.0,5,87.4,Collaborative
+STU0643,8,2.33,Data & Systems; Software Engineering,14.4,85.2,90.1,4,76.0,Reading/Theory
+STU0644,5,1.2,Cloud & DevOps; Data & Systems,13.5,71.4,60.2,5,74.6,Collaborative
+STU0645,8,2.6,Cybersecurity & Networks; Cloud & DevOps,15.5,72.3,76.8,5,82.3,Collaborative
+STU0646,3,2.22,AI & Data Science; Cybersecurity & Networks,20.8,67.9,78.0,7,80.3,Collaborative
+STU0647,5,2.94,AI & Data Science; Software Engineering,13.6,48.7,78.0,4,74.5,Hands-On
+STU0648,6,1.2,Cybersecurity & Networks; AI & Data Science,10.7,43.5,71.8,4,62.0,Hands-On
+STU0649,7,1.78,Cybersecurity & Networks; Cloud & DevOps,16.0,65.5,57.9,3,61.2,Reading/Theory
+STU0650,3,2.28,AI & Data Science; Cloud & DevOps,5.4,92.9,53.7,3,77.6,Hands-On

@@ -1,0 +1,72 @@
+{
+  "courses": {
+    "rows": 32,
+    "exact_duplicates": 2,
+    "id_duplicates": 2,
+    "null_counts": {
+      "course_id": 0,
+      "course_name": 0,
+      "track": 0,
+      "difficulty": 0,
+      "credits": 0,
+      "prerequisites": 3,
+      "tags": 0,
+      "expected_weekly_hours": 2,
+      "description": 2
+    },
+    "total_nulls": 7,
+    "unique_track_variants": 10
+  },
+  "students": {
+    "rows": 674,
+    "exact_duplicates": 18,
+    "id_duplicates": 24,
+    "null_counts": {
+      "student_id": 0,
+      "semester_level": 0,
+      "gpa": 38,
+      "interests": 30,
+      "study_hours_per_week": 40,
+      "video_completion_pct": 33,
+      "quiz_avg_score": 35,
+      "forum_posts": 0,
+      "attendance_rate": 30,
+      "learning_style": 33
+    },
+    "total_nulls": 239,
+    "outliers": {
+      "gpa_out_of_range": 11,
+      "study_hours_out_of_range": 12,
+      "video_pct_out_of_range": 8
+    },
+    "unique_style_variants": 14
+  },
+  "enrollments": {
+    "rows": 6782,
+    "exact_duplicates": 85,
+    "key_duplicates": 85,
+    "null_counts": {
+      "student_id": 0,
+      "course_id": 0,
+      "semester": 0,
+      "grade_score": 341,
+      "grade_letter": 268,
+      "satisfaction_rating": 441,
+      "completion_status": 169,
+      "time_spent_hours": 305
+    },
+    "total_nulls": 1524,
+    "outliers": {
+      "grade_score_out_of_range": 18,
+      "satisfaction_out_of_range": 14
+    },
+    "unique_status_variants": 10
+  },
+  "after_cleaning": {
+    "courses_rows": 30,
+    "students_rows": 650,
+    "enrollments_rows": 6697,
+    "remaining_nulls": 0,
+    "engineered_feature_columns": 47
+  }
+}
