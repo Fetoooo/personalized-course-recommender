@@ -162,10 +162,10 @@ st.markdown(
 
 tab1, tab2, tab3, tab4 = st.tabs(
     [
-        "🎯 Course & Path Recommender",
-        "🧹 Cleaning & Feature Pipeline",
-        "🔗 Association Rules (Apriori vs FP-Growth)",
-        "🤝 Collaborative Filtering & Evaluation",
+        "Course & Path Recommender",
+        "Cleaning & Feature Pipeline",
+        "Association Rules (Apriori vs FP-Growth)",
+        "Collaborative Filtering & Evaluation",
     ]
 )
 
